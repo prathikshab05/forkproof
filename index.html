@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ee">
+  <meta name="description" content="A daily pair of look-alike problems. Choose a method, spot the condition that changes it, and practise telling the two apart.">
+  <meta property="og:title" content="Forkproof · A daily contrast drill">
+  <meta property="og:description" content="Two similar problems. One detail changes how you solve them. Find the fork in your reasoning.">
+  <meta property="og:type" content="website">
+  <title>Forkproof · Daily contrast practice</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="bank.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#app" onclick="event.preventDefault();document.getElementById('app').focus()">Skip to practice</a>
+  <header class="mast">
+    <button class="wordmark" data-page="today" aria-label="Forkproof home"><span class="brand-mark" aria-hidden="true"></span>Forkproof<span class="word-period" aria-hidden="true">.</span></button>
+    <nav aria-label="Workbook navigation"><button data-page="today">Today</button><button data-page="book">Workbook</button><button data-page="add">Add a mistake</button><button data-page="evidence">Research</button></nav>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <template id="landing">
+    <div class="cover">
+      <section class="cover-text" aria-labelledby="cover-title">
+        <p class="rubric"><i aria-hidden="true"></i>Daily contrast practice</p>
+        <h1 id="cover-title">Spot the<br><em>difference.</em></h1>
+        <p class="cover-lead">Two problems look almost identical. One detail changes how you solve them.</p>
+        <p class="cover-body">Try both, then name the detail that made you switch methods.</p>
+        <div class="cover-actions"><button class="primary" data-start="daily">Start today's pair</button><button class="quiet" data-page="book">Choose a topic</button></div>
+        <div class="schedule"><span data-role="due"></span><span data-role="next"></span></div>
+      </section>
+      <figure class="draft" aria-label="A worked contrast. The first expression adds x cubed and sine x. The second multiplies them. Changing the operation changes the derivative rule.">
+        <div class="draft-caption"><span>Derivative rules</span><span>Worked contrast</span></div>
+        <div class="equation-wrap" aria-hidden="true">
+          <div class="eqrow"><span class="case">A</span><span class="eq">x<sup>3</sup> <span class="circled">+</span> sin <i>x</i></span></div>
+          <div class="eqrow shifted"><span class="case">B</span><span class="eq">x<sup>3</sup> <span class="circled tilt">·</span> sin <i>x</i></span></div>
+          <div class="annotation"><span class="pencil-line"></span>Check the operation.</div>
+        </div>
+        <figcaption><span class="red-stroke" aria-hidden="true"></span><span>A uses the sum rule. B needs the product rule.</span></figcaption>
+      </figure>
+    </div>
+  </template>
+</body>
+</html>
+
